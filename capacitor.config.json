@@ -1,0 +1,10 @@
+{
+  "appId": "com.eksebpoints.app",
+  "appName": "اكسب نقاط",
+  "webDir": "dist",
+  "plugins": {
+    "AdMob": {
+      "appId": "ca-app-pub-8835653048049488~4889225863"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "اكسب نقاط",
+  "description": "تطبيق ألعاب ومكافآت يومية لجمع النقاط واستبدالها بشدات ببجي وجواهر فري فاير",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

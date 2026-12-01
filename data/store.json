@@ -1,0 +1,72 @@
+{
+  "players": {
+    "36285d77-69b4-4278-8fd9-340404f32bfe": {
+      "id": "36285d77-69b4-4278-8fd9-340404f32bfe",
+      "secretHash": "38b8494a27b8f397bc2cdf5b2b43ae137e1340dda6dde455c66aa033d1ec660f",
+      "name": "بطل_2903",
+      "points": 0,
+      "referralCode": "EKS2RFET",
+      "referredBy": null,
+      "referralAdCompleted": false,
+      "referralCount": 0,
+      "dailyStreak": 0,
+      "lastDailyClaimDate": null,
+      "lastFreeSpinAt": null,
+      "playTimerSeconds": 0,
+      "enterExitCount": 0,
+      "createdAt": 1796134698837,
+      "shortId": "736337",
+      "totalPointsEarned": 0,
+      "adsWatched": 0,
+      "phone": null
+    },
+    "3f30c159-5b67-46ef-af20-67aa035f8ed3": {
+      "id": "3f30c159-5b67-46ef-af20-67aa035f8ed3",
+      "secretHash": "d170dc14c4c104c8fc031988d00d3374d138e0a316937430679c2d99f367db45",
+      "name": "بطل_4272",
+      "points": 20,
+      "referralCode": "EKSLRW5X",
+      "referredBy": null,
+      "referralAdCompleted": false,
+      "referralCount": 0,
+      "dailyStreak": 0,
+      "lastDailyClaimDate": null,
+      "lastFreeSpinAt": 1796143917179,
+      "playTimerSeconds": 0,
+      "enterExitCount": 0,
+      "createdAt": 1796143917164,
+      "shortId": "558732",
+      "totalPointsEarned": 20,
+      "adsWatched": 0,
+      "phone": null
+    },
+    "f2eca174-4956-4251-a286-54ca12963234": {
+      "id": "f2eca174-4956-4251-a286-54ca12963234",
+      "secretHash": "ba3b5187a7ef9ea72a982a6c94df12f7980bc73359d4b9d8a5f8781f6cd2d412",
+      "name": "بطل_7407",
+      "points": 0,
+      "referralCode": "EKS5454X",
+      "referredBy": null,
+      "referralAdCompleted": false,
+      "referralCount": 0,
+      "dailyStreak": 0,
+      "lastDailyClaimDate": null,
+      "lastFreeSpinAt": null,
+      "playTimerSeconds": 0,
+      "enterExitCount": 0,
+      "createdAt": 1796145796942,
+      "shortId": "317418",
+      "totalPointsEarned": 0,
+      "adsWatched": 0,
+      "phone": null
+    }
+  },
+  "subwayScores": [],
+  "dailyAwardsDistributed": {},
+  "orders": [],
+  "topUpHistory": [],
+  "adminConfig": {
+    "passcodeSalt": "fb1b36fcfffcf0922531bf23cde93469",
+    "passcodeHash": "b540e1ac60ddb5c81ff0add67fa448a2677f439c41e6373696be8a91179d944ca2b385988afa05ce76c410a978e30a2bc9e155437c052f548c0bfcd83eff15bc"
+  }
+}
